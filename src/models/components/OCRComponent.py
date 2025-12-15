@@ -1,0 +1,3 @@
+
+@dataclasses
+class OcrComponent:

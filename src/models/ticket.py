@@ -14,6 +14,8 @@ class Ticket:
     expenseType : ExpenseType
     creation_date: datetime = field(default_factory=datetime.utcnow)
 
+
+
 def update_description(self , nuevo : str) -> None :
     self.description = " ".join(nuevo.strip().split())
 
